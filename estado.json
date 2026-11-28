@@ -1,8 +1,8 @@
 {
  "avisos_hoy": {
   "fecha": "2026-11-28",
-  "n": 77,
-  "mensajes": 41,
+  "n": 114,
+  "mensajes": 49,
   "productos": [
    "🇩🇴 SUNDSÖ -33%",
    "🇩🇴 MÖRBYLÅNGA/ODGER -40%",
@@ -8158,12 +8158,12 @@
    "visto": "2026-11-28"
   },
   "oferta:00633234": {
-   "precio": 475.0,
+   "precio": 239.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
   "oferta:00633347": {
-   "precio": 475.0,
+   "precio": 239.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -8173,7 +8173,7 @@
    "ultimas": true
   },
   "oferta:00633578": {
-   "precio": 1315.0,
+   "precio": 645.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -8234,22 +8234,22 @@
    "ultimas": true
   },
   "oferta:00637345": {
-   "precio": 269.0,
+   "precio": 99.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
   "oferta:00637487": {
-   "precio": 835.0,
+   "precio": 419.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
   "oferta:00639877": {
-   "precio": 415.0,
+   "precio": 419.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
   "oferta:00639882": {
-   "precio": 795.0,
+   "precio": 389.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -10403,7 +10403,7 @@
    "visto": "2026-11-28"
   },
   "oferta:10633262": {
-   "precio": 359.0,
+   "precio": 179.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -10413,7 +10413,7 @@
    "ultimas": true
   },
   "oferta:10633498": {
-   "precio": 595.0,
+   "precio": 299.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -10450,12 +10450,12 @@
    "visto": "2026-11-28"
   },
   "oferta:10639872": {
-   "precio": 795.0,
+   "precio": 389.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
   "oferta:10639886": {
-   "precio": 595.0,
+   "precio": 299.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -12431,7 +12431,7 @@
    "ultimas": true
   },
   "oferta:20633209": {
-   "precio": 595.0,
+   "precio": 299.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -12441,12 +12441,12 @@
    "ultimas": true
   },
   "oferta:20633474": {
-   "precio": 595.0,
+   "precio": 299.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
   "oferta:20633493": {
-   "precio": 835.0,
+   "precio": 419.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -12499,17 +12499,17 @@
    "ultimas": true
   },
   "oferta:20637491": {
-   "precio": 795.0,
+   "precio": 389.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
   "oferta:20639876": {
-   "precio": 835.0,
+   "precio": 419.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
   "oferta:20639881": {
-   "precio": 795.0,
+   "precio": 389.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -13471,6 +13471,10 @@
   },
   "oferta:29601096": {
    "precio": 16285.0,
+   "visto": "2026-11-28"
+  },
+  "oferta:29601124": {
+   "precio": 44285.0,
    "visto": "2026-11-28"
   },
   "oferta:29601336": {
@@ -14609,7 +14613,7 @@
    "visto": "2026-11-28"
   },
   "oferta:30633218": {
-   "precio": 595.0,
+   "precio": 299.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -16771,12 +16775,12 @@
    "visto": "2026-11-28"
   },
   "oferta:40639875": {
-   "precio": 795.0,
+   "precio": 389.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
   "oferta:40639880": {
-   "precio": 495.0,
+   "precio": 239.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -18888,12 +18892,12 @@
    "visto": "2026-11-28"
   },
   "oferta:50633477": {
-   "precio": 359.0,
+   "precio": 179.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
   "oferta:50633496": {
-   "precio": 835.0,
+   "precio": 419.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -18902,12 +18906,12 @@
    "visto": "2026-11-28"
   },
   "oferta:50635344": {
-   "precio": 569.0,
+   "precio": 565.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
   "oferta:50635476": {
-   "precio": 1135.0,
+   "precio": 565.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -18946,7 +18950,7 @@
    "visto": "2026-11-28"
   },
   "oferta:50639870": {
-   "precio": 595.0,
+   "precio": 299.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -20945,17 +20949,17 @@
    "visto": "2026-11-25"
   },
   "oferta:60633226": {
-   "precio": 835.0,
+   "precio": 419.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
   "oferta:60633245": {
-   "precio": 595.0,
+   "precio": 299.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
   "oferta:60633269": {
-   "precio": 659.0,
+   "precio": 329.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -20965,7 +20969,7 @@
    "ultimas": true
   },
   "oferta:60633491": {
-   "precio": 715.0,
+   "precio": 359.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -21026,12 +21030,12 @@
    "visto": "2026-11-28"
   },
   "oferta:60639879": {
-   "precio": 595.0,
+   "precio": 299.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
   "oferta:60639884": {
-   "precio": 299.0,
+   "precio": 149.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -23197,12 +23201,12 @@
    "ultimas": true
   },
   "oferta:70633457": {
-   "precio": 895.0,
+   "precio": 449.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
   "oferta:70633565": {
-   "precio": 205.0,
+   "precio": 209.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -23232,7 +23236,7 @@
    "ultimas": true
   },
   "oferta:70635215": {
-   "precio": 1315.0,
+   "precio": 659.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -23277,7 +23281,7 @@
    "ultimas": true
   },
   "oferta:70639874": {
-   "precio": 415.0,
+   "precio": 209.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -25411,17 +25415,17 @@
    "ultimas": true
   },
   "oferta:80638567": {
-   "precio": 835.0,
+   "precio": 419.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
   "oferta:80639878": {
-   "precio": 595.0,
+   "precio": 299.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
   "oferta:80639883": {
-   "precio": 715.0,
+   "precio": 359.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
@@ -27358,7 +27362,7 @@
    "visto": "2026-11-28"
   },
   "oferta:90633324": {
-   "precio": 299.0,
+   "precio": 149.0,
    "visto": "2026-11-28",
    "ultimas": true
   },
