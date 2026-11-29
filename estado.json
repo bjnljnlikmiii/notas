@@ -1,9 +1,12 @@
 {
  "avisos_hoy": {
   "fecha": "2026-11-29",
-  "n": 0,
-  "mensajes": 0,
-  "productos": []
+  "n": 1,
+  "mensajes": 2,
+  "productos": [
+   "🇪🇸 GULLABERG -8%"
+  ],
+  "primer_enlace": "https://t.me/c/3837947699/719"
  },
  "resumen_diario": "2026-11-28",
  "canales": {
@@ -2781,6 +2784,10 @@
    "precio": 329.0,
    "visto": "2026-11-29"
   },
+  "es-bajada:s09440938": {
+   "precio": 65.0,
+   "visto": "2026-11-29"
+  },
   "es-bajada:s09440962": {
    "precio": 80.0,
    "visto": "2026-11-29"
@@ -3249,6 +3256,10 @@
    "precio": 287.0,
    "visto": "2026-11-29"
   },
+  "es-bajada:s39625011": {
+   "precio": 99.0,
+   "visto": "2026-11-29"
+  },
   "es-bajada:s39625068": {
    "precio": 428.0,
    "visto": "2026-11-29"
@@ -3279,7 +3290,7 @@
   },
   "es-bajada:s49481682": {
    "precio": 112.99,
-   "visto": "2026-11-27"
+   "visto": "2026-11-29"
   },
   "es-bajada:s49544255": {
    "precio": 389.0,
@@ -3397,6 +3408,10 @@
    "precio": 308.0,
    "visto": "2026-11-29"
   },
+  "es-bajada:s59562908": {
+   "precio": 816.0,
+   "visto": "2026-11-29"
+  },
   "es-bajada:s59563738": {
    "precio": 686.0,
    "visto": "2026-11-29"
@@ -3443,6 +3458,10 @@
   },
   "es-bajada:s59611305": {
    "precio": 368.0,
+   "visto": "2026-11-29"
+  },
+  "es-bajada:s59614926": {
+   "precio": 448.98,
    "visto": "2026-11-29"
   },
   "es-bajada:s59619071": {
@@ -3740,7 +3759,7 @@
   },
   "es-bajada:s79638139": {
    "precio": 467.0,
-   "visto": "2026-11-28"
+   "visto": "2026-11-29"
   },
   "es-bajada:s79639073": {
    "precio": 718.0,
@@ -3840,6 +3859,10 @@
   },
   "es-bajada:s89603889": {
    "precio": 277.0,
+   "visto": "2026-11-29"
+  },
+  "es-bajada:s89611342": {
+   "precio": 888.0,
    "visto": "2026-11-29"
   },
   "es-bajada:s89612092": {
