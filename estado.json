@@ -1,8 +1,8 @@
 {
  "avisos_hoy": {
   "fecha": "2026-11-29",
-  "n": 25,
-  "mensajes": 32,
+  "n": 84,
+  "mensajes": 41,
   "productos": [
    "🇪🇸 GULLABERG -8%",
    "🇩🇴 MÖRBYLÅNGA -66%",
@@ -28,7 +28,42 @@
    "🇩🇴 SMYCKA -78%",
    "🇩🇴 VINTERFINT -78%",
    "🇩🇴 VINTERFINT -76%",
-   "🇩🇴 SMYCKA -60%"
+   "🇩🇴 SMYCKA -60%",
+   "🇩🇴 VINTERFINT -78%",
+   "🇩🇴 KOMPLEMENT -75%",
+   "🇩🇴 DUKTIG -70%",
+   "🇩🇴 ÖVNING -70%",
+   "🇩🇴 SÄTERVIDE -70%",
+   "🇩🇴 GANSJÖN -70%",
+   "🇩🇴 VOXNAN -70%",
+   "🇩🇴 LATTJO -70%",
+   "🇩🇴 TIGERFINK -70%",
+   "🇩🇴 JÄTTELIK -70%",
+   "🇩🇴 GÄVLE -70%",
+   "🇩🇴 RAMNEFJÄLL -70%",
+   "🇩🇴 RAMNEFJÄLL -70%",
+   "🇩🇴 TÄNNFORSEN -70%",
+   "🇩🇴 GULLIVER -70%",
+   "🇩🇴 TÄNNFORSEN -70%",
+   "🇩🇴 PINNARP -70%",
+   "🇩🇴 MÖRBYLÅNGA -70%",
+   "🇩🇴 TRANHULT/SANDSHULT -65%",
+   "🇩🇴 TRANHULT/SANDSHULT -65%",
+   "🇩🇴 BERGSHULT/GRANHULT -60%",
+   "🇩🇴 TRANHULT/KROKSHULT -60%",
+   "🇩🇴 MÖRBYLÅNGA/KRYLBO -55%",
+   "🇩🇴 MÖRBYLÅNGA/ODGER -55%",
+   "🇩🇴 MÖRBYLÅNGA/ODGER -55%",
+   "🇩🇴 BERGSHULT/SANDSHULT -54%",
+   "🇩🇴 BERGSHULT/SANDSHULT -54%",
+   "🇩🇴 BERGSHULT/SANDSHULT -53%",
+   "🇩🇴 BERGSHULT/SANDSHULT -53%",
+   "🇩🇴 BERGSHULT/KROKSHULT -52%",
+   "🇩🇴 BURHULT/SANDSHULT -49%",
+   "🇩🇴 BERGSHULT/RAMSHULT -48%",
+   "🇩🇴 MALM -48%",
+   "🇩🇴 MALM/STORKLINTA -40%",
+   "🇩🇴 PAX/FYRUDDEN -40%"
   ],
   "primer_enlace": "https://t.me/c/3837947699/719"
  },
@@ -7377,6 +7412,10 @@
    "precio": 17995.0,
    "visto": "2026-11-29"
   },
+  "family:80334924": {
+   "precio": 11495.0,
+   "visto": "2026-11-29"
+  },
   "family:80507627": {
    "precio": 9995.0,
    "visto": "2026-11-29"
@@ -7533,7 +7572,7 @@
    "visto": "2026-11-29"
   },
   "oferta:00351012": {
-   "precio": 995.0,
+   "precio": 505.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -7562,7 +7601,7 @@
    "visto": "2026-11-29"
   },
   "oferta:00427823": {
-   "precio": 495.0,
+   "precio": 265.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -8035,7 +8074,7 @@
    "visto": "2026-11-29"
   },
   "oferta:00619247": {
-   "precio": 2495.0,
+   "precio": 1495.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -8314,12 +8353,12 @@
    "visto": "2026-11-29"
   },
   "oferta:09325472": {
-   "precio": 1545.0,
+   "precio": 1225.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
   "oferta:09325981": {
-   "precio": 669.0,
+   "precio": 519.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -8333,7 +8372,7 @@
    "visto": "2026-11-29"
   },
   "oferta:09336338": {
-   "precio": 4335.0,
+   "precio": 3015.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -9063,12 +9102,12 @@
    "visto": "2026-11-29"
   },
   "oferta:09581594": {
-   "precio": 23845.0,
+   "precio": 21245.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
   "oferta:09581725": {
-   "precio": 56320.0,
+   "precio": 51120.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -10500,7 +10539,7 @@
    "visto": "2026-11-29"
   },
   "oferta:19305044": {
-   "precio": 50375.0,
+   "precio": 47170.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -11245,7 +11284,7 @@
    "visto": "2026-11-29"
   },
   "oferta:19581602": {
-   "precio": 23505.0,
+   "precio": 20905.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -11254,7 +11293,7 @@
    "visto": "2026-11-29"
   },
   "oferta:19581942": {
-   "precio": 85675.0,
+   "precio": 79175.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -11844,7 +11883,7 @@
    "visto": "2026-11-29"
   },
   "oferta:20467479": {
-   "precio": 17745.0,
+   "precio": 10645.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -12246,7 +12285,7 @@
    "visto": "2026-11-29"
   },
   "oferta:20605447": {
-   "precio": 775.0,
+   "precio": 385.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -12599,7 +12638,7 @@
    "visto": "2026-11-29"
   },
   "oferta:29326041": {
-   "precio": 855.0,
+   "precio": 705.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -13050,7 +13089,7 @@
    "visto": "2026-11-29"
   },
   "oferta:29537411": {
-   "precio": 40895.0,
+   "precio": 39335.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -13334,7 +13373,7 @@
    "visto": "2026-11-29"
   },
   "oferta:29581753": {
-   "precio": 57625.0,
+   "precio": 53725.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -13970,7 +14009,7 @@
    "visto": "2026-11-29"
   },
   "oferta:30464121": {
-   "precio": 995.0,
+   "precio": 775.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -14289,7 +14328,7 @@
    "visto": "2026-11-29"
   },
   "oferta:30588843": {
-   "precio": 1995.0,
+   "precio": 1195.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -14360,7 +14399,7 @@
    "visto": "2026-11-29"
   },
   "oferta:30597951": {
-   "precio": 535.0,
+   "precio": 265.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -14477,7 +14516,7 @@
    "visto": "2026-11-29"
   },
   "oferta:30614644": {
-   "precio": 995.0,
+   "precio": 595.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -14637,7 +14676,7 @@
    "visto": "2026-11-29"
   },
   "oferta:30642369": {
-   "precio": 595.0,
+   "precio": 295.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -14742,7 +14781,7 @@
    "ultimas": true
   },
   "oferta:39326093": {
-   "precio": 1445.0,
+   "precio": 1005.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -14759,7 +14798,7 @@
    "visto": "2026-11-29"
   },
   "oferta:39336332": {
-   "precio": 1455.0,
+   "precio": 1015.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -15160,7 +15199,7 @@
    "visto": "2026-11-29"
   },
   "oferta:39537401": {
-   "precio": 38895.0,
+   "precio": 38035.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -15426,7 +15465,7 @@
    "visto": "2026-11-29"
   },
   "oferta:39581601": {
-   "precio": 23505.0,
+   "precio": 20905.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -15703,7 +15742,7 @@
    "visto": "2026-11-29"
   },
   "oferta:39615390": {
-   "precio": 44775.0,
+   "precio": 41570.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -16589,7 +16628,7 @@
    "visto": "2026-11-29"
   },
   "oferta:40620357": {
-   "precio": 2495.0,
+   "precio": 1495.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -17098,7 +17137,7 @@
    "visto": "2026-11-29"
   },
   "oferta:49489697": {
-   "precio": 132495.0,
+   "precio": 129495.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -17579,12 +17618,12 @@
    "visto": "2026-11-27"
   },
   "oferta:49577665": {
-   "precio": 27490.0,
+   "precio": 23090.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
   "oferta:49578467": {
-   "precio": 53735.0,
+   "precio": 49835.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -17621,12 +17660,12 @@
    "visto": "2026-11-29"
   },
   "oferta:49581629": {
-   "precio": 41490.0,
+   "precio": 37590.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
   "oferta:49581709": {
-   "precio": 43180.0,
+   "precio": 37980.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -17988,7 +18027,7 @@
    "visto": "2026-11-29"
   },
   "oferta:49627439": {
-   "precio": 109395.0,
+   "precio": 107890.0,
    "visto": "2026-11-29"
   },
   "oferta:49627533": {
@@ -18245,7 +18284,7 @@
    "visto": "2026-11-29"
   },
   "oferta:50386245": {
-   "precio": 24795.0,
+   "precio": 21590.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -18990,7 +19029,7 @@
    "visto": "2026-11-29"
   },
   "oferta:59326025": {
-   "precio": 1420.0,
+   "precio": 1195.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -19000,7 +19039,7 @@
    "ultimas": true
   },
   "oferta:59326049": {
-   "precio": 1335.0,
+   "precio": 1015.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -19267,7 +19306,7 @@
    "visto": "2026-11-29"
   },
   "oferta:59477420": {
-   "precio": 96775.0,
+   "precio": 93570.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -19436,7 +19475,7 @@
    "visto": "2026-11-29"
   },
   "oferta:59537400": {
-   "precio": 39395.0,
+   "precio": 38035.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -19633,7 +19672,7 @@
    "visto": "2026-11-29"
   },
   "oferta:59574398": {
-   "precio": 20995.0,
+   "precio": 16595.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -19743,7 +19782,7 @@
    "visto": "2026-11-29"
   },
   "oferta:59581761": {
-   "precio": 58185.0,
+   "precio": 54285.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -20285,7 +20324,7 @@
    "visto": "2026-11-29"
   },
   "oferta:60257182": {
-   "precio": 35.0,
+   "precio": 15.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -21298,6 +21337,10 @@
    "precio": 10660.0,
    "visto": "2026-11-29"
   },
+  "oferta:69489639": {
+   "precio": 86990.0,
+   "visto": "2026-11-29"
+  },
   "oferta:69490317": {
    "precio": 17175.0,
    "visto": "2026-11-29"
@@ -21472,7 +21515,7 @@
    "visto": "2026-11-29"
   },
   "oferta:69537414": {
-   "precio": 40495.0,
+   "precio": 39095.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -21698,7 +21741,7 @@
    "visto": "2026-11-29"
   },
   "oferta:69575364": {
-   "precio": 98850.0,
+   "precio": 98830.0,
    "visto": "2026-11-29"
   },
   "oferta:69575378": {
@@ -21772,7 +21815,7 @@
    "visto": "2026-11-29"
   },
   "oferta:69581609": {
-   "precio": 33525.0,
+   "precio": 30925.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -21785,7 +21828,7 @@
    "visto": "2026-11-27"
   },
   "oferta:69581746": {
-   "precio": 72800.0,
+   "precio": 67600.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -22422,7 +22465,7 @@
    "visto": "2026-11-29"
   },
   "oferta:70328589": {
-   "precio": 995.0,
+   "precio": 475.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -22628,7 +22671,7 @@
    "visto": "2026-11-29"
   },
   "oferta:70535447": {
-   "precio": 11495.0,
+   "precio": 6895.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -22826,7 +22869,7 @@
    "visto": "2026-11-29"
   },
   "oferta:70589505": {
-   "precio": 12595.0,
+   "precio": 6295.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -23389,7 +23432,7 @@
    "ultimas": true
   },
   "oferta:79326029": {
-   "precio": 855.0,
+   "precio": 705.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -24323,7 +24366,7 @@
    "visto": "2026-11-29"
   },
   "oferta:79607492": {
-   "precio": 22490.0,
+   "precio": 21490.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -24444,7 +24487,7 @@
    "visto": "2026-11-29"
   },
   "oferta:79622483": {
-   "precio": 108195.0,
+   "precio": 106690.0,
    "visto": "2026-11-29"
   },
   "oferta:79623086": {
@@ -24851,7 +24894,7 @@
    "visto": "2026-11-29"
   },
   "oferta:80535423": {
-   "precio": 4795.0,
+   "precio": 2875.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -25280,7 +25323,7 @@
    "visto": "2026-11-29"
   },
   "oferta:80634277": {
-   "precio": 695.0,
+   "precio": 399.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -25423,7 +25466,7 @@
    "visto": "2026-11-29"
   },
   "oferta:89290794": {
-   "precio": 1270.0,
+   "precio": 950.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -25679,7 +25722,7 @@
    "ultimas": true
   },
   "oferta:89495837": {
-   "precio": 130995.0,
+   "precio": 129795.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -25817,6 +25860,10 @@
   },
   "oferta:89514727": {
    "precio": 79420.0,
+   "visto": "2026-11-29"
+  },
+  "oferta:89514930": {
+   "precio": 85290.0,
    "visto": "2026-11-29"
   },
   "oferta:89516905": {
@@ -26018,7 +26065,7 @@
    "visto": "2026-11-29"
   },
   "oferta:89568094": {
-   "precio": 26985.0,
+   "precio": 30145.0,
    "visto": "2026-11-29"
   },
   "oferta:89568857": {
@@ -26145,7 +26192,7 @@
    "visto": "2026-11-26"
   },
   "oferta:89577668": {
-   "precio": 55980.0,
+   "precio": 51580.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -26182,17 +26229,17 @@
    "visto": "2026-11-29"
   },
   "oferta:89581627": {
-   "precio": 43010.0,
+   "precio": 39110.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
   "oferta:89581769": {
-   "precio": 51195.0,
+   "precio": 47295.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
   "oferta:89581934": {
-   "precio": 55535.0,
+   "precio": 50335.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -26261,7 +26308,7 @@
    "visto": "2026-11-29"
   },
   "oferta:89599651": {
-   "precio": 108595.0,
+   "precio": 107090.0,
    "visto": "2026-11-29"
   },
   "oferta:89600169": {
@@ -26366,7 +26413,7 @@
    "visto": "2026-11-29"
   },
   "oferta:89607496": {
-   "precio": 27490.0,
+   "precio": 26490.0,
    "visto": "2026-11-29"
   },
   "oferta:89608858": {
@@ -27413,7 +27460,7 @@
    "visto": "2026-11-29"
   },
   "oferta:99246098": {
-   "precio": 50375.0,
+   "precio": 47170.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -27498,7 +27545,7 @@
    "ultimas": true
   },
   "oferta:99326014": {
-   "precio": 1420.0,
+   "precio": 1195.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
@@ -28200,7 +28247,7 @@
    "visto": "2026-11-29"
   },
   "oferta:99581617": {
-   "precio": 35545.0,
+   "precio": 31645.0,
    "visto": "2026-11-29",
    "ultimas": true
   },
