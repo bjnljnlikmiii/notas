@@ -1,11 +1,17 @@
 {
  "avisos_hoy": {
   "fecha": "2026-11-30",
-  "n": 2,
-  "mensajes": 4,
+  "n": 8,
+  "mensajes": 11,
   "productos": [
    "🇩🇴 RIDSTIG -20%",
-   "🇪🇸 LYNGÖR -6%"
+   "🇪🇸 LYNGÖR -6%",
+   "🇩🇴 KUGGIS -64%",
+   "🇩🇴 KUGGIS -57%",
+   "🇩🇴 KUGGIS -30%",
+   "🇩🇴 STOENSE -36%",
+   "🇩🇴 VÄNDPLATS -26%",
+   "🇩🇴 RIDSTIG -25%"
   ],
   "primer_enlace": "https://t.me/c/3837947699/770"
  },
@@ -9390,7 +9396,7 @@
    "visto": "2026-11-30"
   },
   "oferta:09610214": {
-   "precio": 1064.0,
+   "precio": 944.0,
    "visto": "2026-11-30",
    "ultimas": true
   },
@@ -12292,7 +12298,7 @@
    "visto": "2026-11-30"
   },
   "oferta:20600968": {
-   "precio": 1275.0,
+   "precio": 1195.0,
    "visto": "2026-11-30",
    "destacado": "2026-11-30"
   },
@@ -12377,7 +12383,7 @@
    "destacado": "2026-11-30"
   },
   "oferta:20610199": {
-   "precio": 419.0,
+   "precio": 299.0,
    "visto": "2026-11-30",
    "ultimas": true
   },
@@ -14498,7 +14504,7 @@
    "visto": "2026-11-30"
   },
   "oferta:30600939": {
-   "precio": 3435.0,
+   "precio": 3195.0,
    "visto": "2026-11-30",
    "destacado": "2026-11-30"
   },
@@ -16741,7 +16747,7 @@
    "visto": "2026-11-30"
   },
   "oferta:40629145": {
-   "precio": 3995.0,
+   "precio": 3193.0,
    "visto": "2026-11-30",
    "destacado": "2026-11-30"
   },
@@ -26347,7 +26353,7 @@
    "visto": "2026-11-30"
   },
   "oferta:89600169": {
-   "precio": 524.0,
+   "precio": 378.0,
    "visto": "2026-11-30",
    "ultimas": true
   },
@@ -27024,7 +27030,7 @@
    "visto": "2026-11-30"
   },
   "oferta:90575300": {
-   "precio": 2795.0,
+   "precio": 2895.0,
    "visto": "2026-11-30",
    "destacado": "2026-11-30"
   },
