@@ -1,8 +1,8 @@
 {
  "avisos_hoy": {
   "fecha": "2026-11-30",
-  "n": 15,
-  "mensajes": 20,
+  "n": 16,
+  "mensajes": 22,
   "productos": [
    "🇩🇴 RIDSTIG -20%",
    "🇪🇸 LYNGÖR -6%",
@@ -18,7 +18,8 @@
    "🇩🇴 EKHOLMA -20%",
    "🇩🇴 EKHOLMA -20%",
    "🇩🇴 EKHOLMA -20%",
-   "🇩🇴 EKHOLMA -20%"
+   "🇩🇴 EKHOLMA -20%",
+   "🇪🇸 IKEA 365+ -50%"
   ],
   "primer_enlace": "https://t.me/c/3837947699/770"
  },
@@ -4201,6 +4202,10 @@
    "precio": 1087.0,
    "visto": "2026-11-30"
   },
+  "es-family:00286917": {
+   "precio": 3.99,
+   "visto": "2026-11-30"
+  },
   "es-family:00298128": {
    "precio": 295.0,
    "visto": "2026-11-30"
@@ -4237,6 +4242,18 @@
    "precio": 118.0,
    "visto": "2026-11-30"
   },
+  "es-family:10588684": {
+   "precio": 54.99,
+   "visto": "2026-11-30"
+  },
+  "es-family:20309300": {
+   "precio": 2.99,
+   "visto": "2026-11-30"
+  },
+  "es-family:20330066": {
+   "precio": 19.99,
+   "visto": "2026-11-30"
+  },
   "es-family:20449517": {
    "precio": 10.99,
    "visto": "2026-11-30"
@@ -4257,8 +4274,20 @@
    "precio": 295.0,
    "visto": "2026-11-30"
   },
+  "es-family:20592732": {
+   "precio": 34.99,
+   "visto": "2026-11-30"
+  },
+  "es-family:30352915": {
+   "precio": 6.99,
+   "visto": "2026-11-30"
+  },
   "es-family:30439476": {
    "precio": 169.0,
+   "visto": "2026-11-30"
+  },
+  "es-family:30488966": {
+   "precio": 19.99,
    "visto": "2026-11-30"
   },
   "es-family:30580700": {
@@ -4267,6 +4296,10 @@
   },
   "es-family:30608704": {
    "precio": 3.99,
+   "visto": "2026-11-30"
+  },
+  "es-family:40256621": {
+   "precio": 6.99,
    "visto": "2026-11-30"
   },
   "es-family:40456922": {
@@ -4293,8 +4326,20 @@
    "precio": 99.0,
    "visto": "2026-11-30"
   },
+  "es-family:50530785": {
+   "precio": 9.99,
+   "visto": "2026-11-30"
+  },
   "es-family:50611277": {
    "precio": 23.99,
+   "visto": "2026-11-30"
+  },
+  "es-family:50615082": {
+   "precio": 9.99,
+   "visto": "2026-11-30"
+  },
+  "es-family:50622068": {
+   "precio": 6.99,
    "visto": "2026-11-30"
   },
   "es-family:50626250": {
@@ -4321,6 +4366,14 @@
    "precio": 14.99,
    "visto": "2026-11-30"
   },
+  "es-family:60615067": {
+   "precio": 14.99,
+   "visto": "2026-11-30"
+  },
+  "es-family:70290459": {
+   "precio": 59.99,
+   "visto": "2026-11-30"
+  },
   "es-family:70453762": {
    "precio": 135.0,
    "visto": "2026-11-30"
@@ -4335,6 +4388,14 @@
   },
   "es-family:70530609": {
    "precio": 140.0,
+   "visto": "2026-11-30"
+  },
+  "es-family:70532123": {
+   "precio": 14.99,
+   "visto": "2026-11-30"
+  },
+  "es-family:70585121": {
+   "precio": 2.99,
    "visto": "2026-11-30"
   },
   "es-family:70593606": {
@@ -4371,6 +4432,10 @@
   },
   "es-family:90493446": {
    "precio": 295.0,
+   "visto": "2026-11-30"
+  },
+  "es-family:90608070": {
+   "precio": 6.49,
    "visto": "2026-11-30"
   },
   "es-family:90608720": {
@@ -7058,6 +7123,26 @@
    "visto": "2026-11-30",
    "ultimas": true
   },
+  "es-tienda:00287295": {
+   "precio": 2.99,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:00422321": {
+   "precio": 4.05,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:00428549": {
+   "precio": 5.03,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:00509786": {
+   "precio": 1.49,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:00592752": {
+   "precio": 11.99,
+   "visto": "2026-11-30"
+  },
   "es-tienda:00600610": {
    "precio": 30.09,
    "visto": "2026-11-30"
@@ -7070,6 +7155,26 @@
    "precio": 3.99,
    "visto": "2026-11-30"
   },
+  "es-tienda:20291767": {
+   "precio": 3.99,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:20317079": {
+   "precio": 1.79,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:20434832": {
+   "precio": 0.59,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:20476346": {
+   "precio": 1.99,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:20485548": {
+   "precio": 1.0,
+   "visto": "2026-11-30"
+  },
   "es-tienda:20609860": {
    "precio": 50.39,
    "visto": "2026-11-30"
@@ -7078,20 +7183,68 @@
    "precio": 5.03,
    "visto": "2026-11-30"
   },
+  "es-tienda:30175140": {
+   "precio": 4.05,
+   "visto": "2026-11-30"
+  },
   "es-tienda:30213076": {
    "precio": 39.99,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:30238543": {
+   "precio": 3.79,
    "visto": "2026-11-30"
   },
   "es-tienda:30607375": {
    "precio": 2.99,
    "visto": "2026-11-30"
   },
+  "es-tienda:40291766": {
+   "precio": 3.99,
+   "visto": "2026-11-30"
+  },
   "es-tienda:40465733": {
    "precio": 19.99,
    "visto": "2026-11-30"
   },
+  "es-tienda:40484270": {
+   "precio": 20.09,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:40566341": {
+   "precio": 1.0,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:40574435": {
+   "precio": 1.19,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:40610749": {
+   "precio": 2.0,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:40613026": {
+   "precio": 3.99,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:50035752": {
+   "precio": 1.99,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:50395382": {
+   "precio": 1.49,
+   "visto": "2026-11-30"
+  },
   "es-tienda:50522040": {
    "precio": 40.04,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:60136623": {
+   "precio": 5.03,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:70186090": {
+   "precio": 0.69,
    "visto": "2026-11-30"
   },
   "es-tienda:70319028": {
@@ -7102,8 +7255,16 @@
    "precio": 30.09,
    "visto": "2026-11-30"
   },
+  "es-tienda:80012853": {
+   "precio": 2.99,
+   "visto": "2026-11-30"
+  },
   "es-tienda:80607368": {
    "precio": 5.99,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:87077700": {
+   "precio": 2.0,
    "visto": "2026-11-30"
   },
   "es-tienda:90091760": {
@@ -7114,8 +7275,20 @@
    "precio": 12.0,
    "visto": "2026-11-30"
   },
+  "es-tienda:90184047": {
+   "precio": 4.31,
+   "visto": "2026-11-30"
+  },
   "es-tienda:90207402": {
    "precio": 14.1,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:90341170": {
+   "precio": 20.0,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:90425626": {
+   "precio": 0.79,
    "visto": "2026-11-30"
   },
   "es-tienda:s09581513": {
@@ -7138,12 +7311,28 @@
    "precio": 97.01,
    "visto": "2026-11-30"
   },
+  "es-tienda:s39626529": {
+   "precio": 37.7,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:s39642510": {
+   "precio": 3.78,
+   "visto": "2026-11-30"
+  },
   "es-tienda:s49506593": {
    "precio": 179.54,
    "visto": "2026-11-30"
   },
   "es-tienda:s49581511": {
    "precio": 125.97,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:s59626552": {
+   "precio": 43.68,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:s69626537": {
+   "precio": 56.66,
    "visto": "2026-11-30"
   },
   "es-tienda:s69898415": {
@@ -7160,6 +7349,10 @@
   },
   "es-tienda:s89581509": {
    "precio": 60.44,
+   "visto": "2026-11-30"
+  },
+  "es-tienda:s89599364": {
+   "precio": 198.51,
    "visto": "2026-11-30"
   },
   "family:00474452": {
