@@ -1,8 +1,8 @@
 {
  "avisos_hoy": {
   "fecha": "2026-12-17",
-  "n": 100,
-  "mensajes": 12,
+  "n": 101,
+  "mensajes": 14,
   "productos": [
    "🇩🇴 BUSKVERK -72%",
    "🇩🇴 LÄTTBAKAD -71%",
@@ -8011,7 +8011,7 @@
   },
   "oferta:20622767": {
    "precio": 1515.0,
-   "visto": "2026-12-16"
+   "visto": "2026-12-17"
   },
   "oferta:20623738": {
    "precio": 675.0,
@@ -8322,6 +8322,11 @@
   "oferta:30464121": {
    "precio": 1815.0,
    "visto": "2026-12-14",
+   "ultimas": true
+  },
+  "oferta:30477637": {
+   "precio": 245.0,
+   "visto": "2026-12-17",
    "ultimas": true
   },
   "oferta:30478137": {
@@ -9787,6 +9792,10 @@
   },
   "oferta:50608411": {
    "precio": 359.0,
+   "visto": "2026-12-17"
+  },
+  "oferta:50608557": {
+   "precio": 2095.0,
    "visto": "2026-12-17"
   },
   "oferta:50608944": {
