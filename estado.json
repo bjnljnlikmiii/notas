@@ -1,11 +1,12 @@
 {
  "avisos_hoy": {
   "fecha": "2026-12-20",
-  "n": 2,
-  "mensajes": 3,
+  "n": 3,
+  "mensajes": 5,
   "productos": [
    "🇩🇴 SNÖSISKA -68%",
-   "🇩🇴 TÄRNABY -0%"
+   "🇩🇴 TÄRNABY -0%",
+   "🇩🇴 VINTERFINT -70%"
   ],
   "primer_enlace": "https://t.me/c/3837947699/991"
  },
@@ -3192,6 +3193,10 @@
   },
   "es-bajada:s19338426": {
    "precio": 14.97,
+   "visto": "2026-12-20"
+  },
+  "es-bajada:s19418890": {
+   "precio": 160.0,
    "visto": "2026-12-20"
   },
   "es-bajada:s19440928": {
@@ -12104,6 +12109,10 @@
    "precio": 45225.0,
    "visto": "2026-12-20"
   },
+  "oferta:49657879": {
+   "precio": 19690.0,
+   "visto": "2026-12-20"
+  },
   "oferta:49829084": {
    "precio": 5450.0,
    "visto": "2026-12-20"
@@ -13866,7 +13875,7 @@
   },
   "oferta:69318317": {
    "precio": 15495.0,
-   "visto": "2026-12-19"
+   "visto": "2026-12-20"
   },
   "oferta:69325469": {
    "precio": 1265.0,
@@ -17152,6 +17161,11 @@
   },
   "oferta:90633668": {
    "precio": 475.0,
+   "visto": "2026-12-20",
+   "ultimas": true
+  },
+  "oferta:90635323": {
+   "precio": 179.0,
    "visto": "2026-12-20",
    "ultimas": true
   },
