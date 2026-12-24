@@ -1,11 +1,29 @@
 {
  "avisos_hoy": {
   "fecha": "2026-12-23",
-  "n": 2,
-  "mensajes": 4,
+  "n": 20,
+  "mensajes": 11,
   "productos": [
    "🇪🇸 STOCKHOLM 2025 -20%",
-   "🇪🇸 VESTERÖY -13%"
+   "🇪🇸 VESTERÖY -13%",
+   "🇪🇸 SYMFONISK -0%",
+   "🇪🇸 TRÅDFRI -0%",
+   "🇪🇸 VISBÄCK -0%",
+   "🇪🇸 FLISAT -0%",
+   "🇪🇸 LUNNOM -0%",
+   "🇪🇸 VATTENMOTT -0%",
+   "🇪🇸 JÄTTEGRAN -0%",
+   "🇪🇸 KALKKÄRR -0%",
+   "🇪🇸 VARDAGEN -0%",
+   "🇪🇸 TRÅDFRI / STYRBAR -0%",
+   "🇪🇸 IDROTTSPLATS -0%",
+   "🇪🇸 KLASSRUM -0%",
+   "🇪🇸 TURBOKASTANJ -0%",
+   "🇪🇸 STORSELE -0%",
+   "🇪🇸 STORSELE -0%",
+   "🇪🇸 FOTINGEN -0%",
+   "🇪🇸 KULINARISK -0%",
+   "🇪🇸 FINSMAKARE -0%"
   ],
   "primer_enlace": "https://t.me/c/3837947699/1023"
  },
@@ -6132,6 +6150,96 @@
   "es-tienda:s89581509": {
    "precio": 60.44,
    "visto": "2026-12-23"
+  },
+  "es-ultimas:00423028": {
+   "precio": 5.99,
+   "visto": "2026-12-23",
+   "ultimas": true
+  },
+  "es-ultimas:00555863": {
+   "precio": 59.99,
+   "visto": "2026-12-23",
+   "ultimas": true
+  },
+  "es-ultimas:10456358": {
+   "precio": 199.0,
+   "visto": "2026-12-23",
+   "ultimas": true
+  },
+  "es-ultimas:10539368": {
+   "precio": 5.99,
+   "visto": "2026-12-23",
+   "ultimas": true
+  },
+  "es-ultimas:10569261": {
+   "precio": 22.99,
+   "visto": "2026-12-23",
+   "ultimas": true
+  },
+  "es-ultimas:20201682": {
+   "precio": 99.0,
+   "visto": "2026-12-23",
+   "ultimas": true
+  },
+  "es-ultimas:20572263": {
+   "precio": 9.99,
+   "visto": "2026-12-23",
+   "ultimas": true
+  },
+  "es-ultimas:50411768": {
+   "precio": 749.0,
+   "visto": "2026-12-23",
+   "ultimas": true
+  },
+  "es-ultimas:50492321": {
+   "precio": 4.99,
+   "visto": "2026-12-23",
+   "ultimas": true
+  },
+  "es-ultimas:50566449": {
+   "precio": 59.99,
+   "visto": "2026-12-23",
+   "ultimas": true
+  },
+  "es-ultimas:50591076": {
+   "precio": 11.99,
+   "visto": "2026-12-23",
+   "ultimas": true
+  },
+  "es-ultimas:70256993": {
+   "precio": 12.99,
+   "visto": "2026-12-23",
+   "ultimas": true
+  },
+  "es-ultimas:70273596": {
+   "precio": 5.99,
+   "visto": "2026-12-23",
+   "ultimas": true
+  },
+  "es-ultimas:70421059": {
+   "precio": 649.0,
+   "visto": "2026-12-23",
+   "ultimas": true
+  },
+  "es-ultimas:70518179": {
+   "precio": 5.49,
+   "visto": "2026-12-23",
+   "ultimas": true
+  },
+  "es-ultimas:90573004": {
+   "precio": 5.99,
+   "visto": "2026-12-23",
+   "ultimas": true
+  },
+  "es-ultimas:s69505955": {
+   "precio": 15.48,
+   "visto": "2026-12-23",
+   "ultimas": true
+  },
+  "es-ultimas:s89548218": {
+   "precio": 119.0,
+   "visto": "2026-12-23",
+   "ultimas": true
   },
   "family:00582442": {
    "precio": 5995.0,
